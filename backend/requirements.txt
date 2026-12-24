@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-multipart>=0.0.20,<1
+pydantic>=2.10,<3
+zeroconf>=0.136,<1
+cryptography>=44,<47
+pystray>=0.19.5,<1
+Pillow>=11,<13
+PyInstaller>=6.11,<7
+winotify>=1.1.0,<2
+
+# Test dependencies
+pytest>=8.3,<9
+httpx>=0.28,<1
+websockets>=14,<16

@@ -1,0 +1,105 @@
+# ==============================
+# FRONTEND
+# ==============================
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# ==============================
+# PYTHON
+# ==============================
+.venv/
+venv/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+backend/.pytest_cache/
+*.py[cod]
+
+# ==============================
+# BUILD ARTIFACTS
+# ==============================
+build/
+dist/
+backend/build/
+backend/dist/
+backend/build-rebuilt/
+backend/dist-rebuilt/
+backend/build-token/
+backend/dist-token/
+dist-installer/
+installer/output/
+
+# ==============================
+# ENVIRONMENT & SECRETS
+# ==============================
+.env
+.env.*
+!.env.example
+*.token
+secrets/
+**/secrets/
+
+# ==============================
+# CERTIFICATES & PRIVATE KEYS
+# ==============================
+**/certificates/
+**/certs/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# ==============================
+# DATABASES & RUNTIME DATA
+# ==============================
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+*.db-*
+*.sqlite-wal
+*.sqlite-shm
+
+# ==============================
+# PERSONAL FILE TRANSFERS
+# ==============================
+Incoming/
+Outgoing/
+Temporary/
+BinZate Storage/
+storage/
+backend/storage/
+
+# ==============================
+# LOGS
+# ==============================
+*.log
+logs/
+**/logs/
+
+# ==============================
+# TEST & COVERAGE
+# ==============================
+.coverage
+htmlcov/
+.tox/
+
+# ==============================
+# OPERATING SYSTEM
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ==============================
+# EDITORS
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
